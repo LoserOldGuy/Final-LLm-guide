@@ -1,0 +1,8 @@
+{
+  "name": "Copy of Copy of Project Lilly: Recovery OS Interface",
+  "description": "A high-performance command center for Project Lilly, designed for local AI orchestration, real-time cybersecurity recovery, and persistent knowledge management.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
